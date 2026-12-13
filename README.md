@@ -1,5 +1,16 @@
 # F24Editabile
 
+> [!NOTE]
+> **Versione web ufficiale aggiornata:** questo repository contiene una versione precedente del progetto. La piattaforma attiva e costantemente aggiornata è disponibile su **[f24editabile.com](https://f24editabile.com/)**.
+>
+> **Strumenti online gratuiti:**
+> - **Moduli F24 compilabili e stampabili** (Ordinario, Semplificato, Elide, Accise): [f24editabile.com](https://f24editabile.com/)
+> - **Calcolo Codice Fiscale** e **Codice Fiscale Inverso**: [calcolo-codice-fiscale](https://f24editabile.com/strumenti-utili/calcolo-codice-fiscale/) · [codice-fiscale-inverso](https://f24editabile.com/strumenti-utili/codice-fiscale-inverso/)
+> - **Verifica Partita IVA**: [verifica-partita-iva](https://f24editabile.com/strumenti-utili/verifica-partita-iva/)
+> - **Verifica e calcolo IBAN**: [verifica-iban](https://f24editabile.com/strumenti-utili/verifica-iban/)
+> - **Codici Tributo F24** e **Scadenze F24**: [codici-tributo-f24](https://f24editabile.com/strumenti-utili/codici-tributo-f24/) · [scadenze-f24](https://f24editabile.com/strumenti-utili/scadenze-f24/)
+> - **Estensione Chrome ufficiale** (Codice Fiscale, P.IVA e IBAN nel browser): [Chrome Web Store](https://chromewebstore.google.com/detail/jellpkhomenmhjcabaopbcchndnhmoek)
+
 F24Editabile è un'applicazione web avanzata per la preparazione di documenti fiscali italiani che semplifica processi complessi attraverso un design innovativo e una tecnologia user-friendly.
 
 ## 🔄 Migrazione a Vue.js
